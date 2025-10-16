@@ -1,0 +1,52 @@
+﻿<Page
+    x:Class="UF12Application.Pages.Registry"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:UF12Application"
+    xmlns:localModel="using:UF12Application.DataModel"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        <StackPanel VerticalAlignment="Top" Width="500" HorizontalAlignment="Left" Orientation="Vertical">
+            <TextBlock Text="Gestione Anagrafica" FontSize="20" HorizontalAlignment="Center"
+                       Foreground="BlueViolet"  Margin="10"/>
+            <ListView  Name="lvwRegistry" Height="50"
+                Background="Yellow"
+                BorderBrush="Gray"
+                BorderThickness="1">        
+                <!--<ListView.ItemTemplate >
+                    <DataTemplate x:DataType="localModel:AnagView">
+                        <StackPanel >
+                            <TextBlock Text="{x:Bind Enrollment}" Width="100" Margin="0,0,10,0"/>
+                <TextBlock Text="{x:Bind FullName}" Width="150" Margin="0,0,10,0"/>
+                <TextBlock Text="{x:Bind Email}" Width="150" Margin="0,0,10,0"/>
+                <TextBlock Text="{x:Bind Phone}" Width="100"/>
+                            --><!--<TextBlock Text="sss" FontSize="20" Foreground="Red" VerticalAlignment="Top"/>--><!--
+                        </StackPanel>
+                    </DataTemplate>
+                </ListView.ItemTemplate>-->
+            </ListView>
+            <TextBlock Text="Matricola" Margin="10"/>
+            <TextBox Name="txtEnrollment" Width="200" HorizontalAlignment="Left" Margin="10,0,0,5"/>
+            <TextBlock Text="Nominativo" Margin="10"/>
+            <TextBox Name="txtFullName" Width="200" HorizontalAlignment="Left" Margin="10,0,0,5"/>
+            <TextBlock Text="Email" Margin="10"/>
+            <TextBox Name="txtEmail" Width="200" HorizontalAlignment="Left" Margin="10,0,0,5"/>
+            <TextBlock Text="Phone" Margin="10"/>
+            <TextBox Name="txtPhone" Width="200" HorizontalAlignment="Left" Margin="10,0,0,5"/>
+
+            <Button Name="btnInsertRegistry" Content="Inserisci Anag" Click="btnInsertRegistry_Click" Margin="10,20" />
+            <Button Name="btnSaveJsonANag" Content="Salva JSON" Click="btnSaveJsonANag_Click" Margin="10" />
+            <Button Name="btnSaveXMLANag" Content="Salva XML" Click="btnSaveXMLANag_Click" Margin="10" />
+            <Button Name="btnReadJsJSONAnag" Content="Leggi File JSON" Click="btnReadJsJSONAnag_Click" Margin="10" />
+            <Button Name="btnReadXMLAnag" Content="Leggi File XML" Click="btnReadXMLAnag_Click" Margin="10" />
+
+            <!-- RIMOSSO ListView.View: NON SUPPORTATO IN UWP ListView -->
+            
+            <TextBlock Name="StatusOperation" />
+        </StackPanel>
+    </Grid>
+</Page>

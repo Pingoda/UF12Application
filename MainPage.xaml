@@ -1,0 +1,22 @@
+﻿<Page
+    x:Class="UF12Application.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:UF12Application"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+        <StackPanel HorizontalAlignment="Left">
+            <TextBlock Text="Username" FontSize="20" Foreground="BlueViolet" Margin="10,10,10,10"/>
+            <TextBox PlaceholderText="Inserire lo username" FontSize="20" Name="txtUsername"  Width="300"/>
+            <TextBlock Text="Password" FontSize="20" Foreground="BlueViolet" Margin="10,10,10,10"/>
+            <PasswordBox PlaceholderText="Inserire password" FontSize="20" Name="pwdPassword" Width="300"/>
+            <Button Name="btnConfirm" Content="Conferma" Click="btnConfirm_Click"/>
+            <CheckBox Name="chkNewUser" Content="Nuovo Utente" FontSize="20" Margin="10,10,10,10"/>
+            <TextBlock Name="tbxError" Foreground="Red" FontSize="20"/>
+        </StackPanel>
+    </Grid>
+</Page>
